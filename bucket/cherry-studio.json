@@ -1,21 +1,20 @@
 {
-    "version": "2.2.7",
-    "description": "🍒 Cherry Studio is a desktop client that supports for multiple LLM providers.",
-    "homepage": "https://cherry-ai.com/",
+    "version": "2.2.8",
+    "description": "Cherry Studio is a desktop client that supports for multiple LLM providers. Support deepseek-r1",
+    "homepage": "https://cherry-ai.com",
     "license": {
-        "identifier": "Apache-2.0",
+        "identifier": "Freeware",
         "url": "https://github.com/CherryHQ/cherry-studio/blob/main/LICENSE"
     },
+    "notes": "https://github.com/ViCrack/scoop-bucket/blob/master/bucket/cherry-studio.json",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.7/Cherry-Studio-2.2.7-win-x64-setup.exe#/dl.7z",
-            "hash": "sha512:8fb34aa1e0607eeb8834c7898287197cd6712e591e5ddb746fb479970d09efa038ff5226187c190f6fa1509dcc51eaa642598821089bdc50ebc47e37db5623e0",
-            "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\""
-        },
-        "arm64": {
-            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.7/Cherry-Studio-2.2.7-win-arm64-setup.exe#/dl.7z",
-            "hash": "8aa4bae8cff85563d31f4851188c4efc122e022d1361563cfcb4b2226a3ef15e",
-            "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-arm64.7z\" \"$dir\""
+            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.8/Cherry-Studio-2.2.8-win-x64-portable.exe#/dl.7z",
+            "hash": "7fa80c01e054c008e66c6ec8411beb9a7f711eedfd040881e9197f87e43e8b82",
+            "pre_install": [
+                "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"; if (!(Test-Path \"$persist_dir\\vicrack.test\")) { }",
+                "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*\" -Force -Recurse"
+            ]
         }
     },
     "shortcuts": [
@@ -24,37 +23,13 @@
             "Cherry Studio"
         ]
     ],
-    "installer": {
-        "script": [
-            "Remove-Item \"$dir\\`$*\" -Force -Recurse",
-            ". \"$bucketsdir\\$bucket\\bin\\utils.ps1\"",
-            "New-PersistDirectory \"$env:APPDATA\\CherryStudio\" \"$persist_dir\\AppData\" -Migrate"
-        ]
-    },
-    "pre_uninstall": [
-        "$bucket = $install.bucket",
-        ". \"$bucketsdir\\$bucket\\bin\\utils.ps1\"",
-        "Stop-App",
-        "Remove-Junction \"$env:APPDATA\\CherryStudio\""
-    ],
     "checkver": {
         "github": "https://github.com/CherryHQ/cherry-studio"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v$version/Cherry-Studio-$version-win-x64-setup.exe#/dl.7z",
-                "hash": {
-                    "mode": "extract",
-                    "url": "$baseurl/latest.yml",
-                    "regex": "sha512:\\s+$base64"
-                }
-            },
-            "arm64": {
-                "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v$version/Cherry-Studio-$version-win-arm64-setup.exe#/dl.7z",
-                "hash": {
-                    "mode": "download"
-                }
+                "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v$version/Cherry-Studio-$version-win-x64-portable.exe#/dl.7z"
             }
         }
     }
