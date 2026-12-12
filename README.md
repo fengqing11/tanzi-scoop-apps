@@ -60,10 +60,10 @@ scoop bucket add apps https://github.com/kkzzhizhou/scoop-apps
 - ScoopInstaller/Java
 - ScoopInstaller/Versions
 - hoilc/scoop-lemon
-- borger/scoop-galaxy-integrations
 - TheRandomLabs/Scoop-Spotify
-- TheCjw/scoop-retools
+- borger/scoop-galaxy-integrations
 - ScoopInstaller/Nirsoft
+- TheCjw/scoop-retools
 - kodybrown/scoop-nirsoft
 - TheRandomLabs/scoop-nonportable
 - littleli/scoop-clojure
@@ -158,8 +158,8 @@ scoop bucket add apps https://github.com/kkzzhizhou/scoop-apps
 - windedge/ladle-bucket
 - ShuguangSun/sgs-scoop-bucket
 - Locietta/sniffer
-- plutotree/scoop-bucket
 - wanstarge/scoopx
+- plutotree/scoop-bucket
 - younger-1/scoop-it
 - The-Simples/scoop-minecraft
 - jcwillox/scoop-python
