@@ -1,5 +1,5 @@
 {
-    "version": "1.15.0-beta.4",
+    "version": "1.15.0-beta.6",
     "description": "The universal proxy platform.",
     "homepage": "https://sing-box.sagernet.org",
     "license": {
@@ -8,19 +8,19 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-windows-amd64.zip",
-            "extract_dir": "sing-box-1.15.0-beta.4-windows-amd64",
-            "hash": "a0503c39f7a873322f4ecb053a74e18465bbc1fa13a397df2824dd984adea994"
+            "url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-windows-amd64.zip",
+            "extract_dir": "sing-box-1.15.0-beta.6-windows-amd64",
+            "hash": "6e05b5df8eebfcaa2057d6f4e0cffabfee5794c312540819743e3849908e2374"
         },
         "32bit": {
-            "url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-windows-386.zip",
-            "extract_dir": "sing-box-1.15.0-beta.4-windows-386",
-            "hash": "82b0baca91867ba7930013d0c1b233b1aa035ef44cea8b019f289ae889803c91"
+            "url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-windows-386.zip",
+            "extract_dir": "sing-box-1.15.0-beta.6-windows-386",
+            "hash": "039ea404b8d46f69a23f3a533fffc93da96bb47b11d5834c1b5a665dd329d22f"
         },
         "arm64": {
-            "url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-windows-arm64.zip",
-            "extract_dir": "sing-box-1.15.0-beta.4-windows-arm64",
-            "hash": "90c2d6a1876cb66a6278ea5a3eb63981e88885df9e5e4e7805d1d27c8309355b"
+            "url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-windows-arm64.zip",
+            "extract_dir": "sing-box-1.15.0-beta.6-windows-arm64",
+            "hash": "2d33692e9d4cb15aa5037a04ffd953f3f0c17e9a9909f65483e5f2cffec01189"
         }
     },
     "bin": "sing-box.exe",
