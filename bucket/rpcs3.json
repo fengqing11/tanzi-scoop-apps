@@ -1,6 +1,6 @@
 {
-    "version": "0.0.44-20783",
-    "description": "Open-source Sony PlayStation 3 emulator",
+    "version": "0.0.44-20794",
+    "description": "Sony PlayStation 3 emulator",
     "homepage": "https://rpcs3.net/",
     "license": {
         "identifier": "GPL-2.0",
@@ -17,12 +17,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/RPCS3/rpcs3-binaries-win/releases/download/build-127867be7ace3eb40b2bdc0ac0b2e75bfedce18b/rpcs3-v0.0.44-20783-127867be_win64_msvc.7z",
-            "hash": "86704603ad1889da591bed5cfa05b57631681e931db2b3482f176e7be6fde79d"
+            "url": "https://github.com/RPCS3/rpcs3-binaries-win/releases/download/build-811097ac5d59a6369113aee3abb5346ab9325231/rpcs3-v0.0.44-20794-811097ac_win64_msvc.7z",
+            "hash": "3ad05ba18681e5c882392e691cb2441c13097781dcce8ea8dc042058ae2a8917"
         },
         "arm64": {
-            "url": "https://github.com/RPCS3/rpcs3-binaries-win-arm64/releases/download/build-127867be7ace3eb40b2bdc0ac0b2e75bfedce18b/rpcs3-v0.0.44-20783-127867be_win64_aarch64_clang.7z",
-            "hash": "b76233a79bc8c6343fb6249dc2e32f34f56eeea2f15430d64765631e5d279de3"
+            "url": "https://github.com/RPCS3/rpcs3-binaries-win-arm64/releases/download/build-811097ac5d59a6369113aee3abb5346ab9325231/rpcs3-v0.0.44-20794-811097ac_win64_aarch64_clang.7z",
+            "hash": "8a0e86aeb5b9874614af240ae630787937a81b00d69d32c811e43178ab954fba"
         }
     },
     "pre_install": [
@@ -33,11 +33,10 @@
         "   '[Meta]', 'checkUpdateStart=false' | Set-Content \"$dir\\GuiConfigs\\CurrentSettings.ini\"",
         "}"
     ],
-    "bin": "rpcs3.exe",
     "shortcuts": [
         [
             "rpcs3.exe",
-            "RPCS3"
+            "Sony PlayStation 3 [ps3][rpcs3]"
         ]
     ],
     "persist": [
@@ -58,9 +57,9 @@
         "patches"
     ],
     "checkver": {
-        "url": "https://api.github.com/repos/RPCS3/rpcs3-binaries-win/releases/latest",
-        "jsonpath": "$.assets[?(@.name =~ /rpcs3-v[a-f\\d.-]+_win64_msvc\\.7z/)].browser_download_url",
-        "regex": "releases/download/(?<build>build-[a-f\\d]+)/rpcs3-v(?<version>[\\d.-]+)-(?<commit>[a-f\\d]+)_win64_msvc\\.7z"
+        "url": "https://api.github.com/repos/RPCS3/rpcs3-binaries-win-arm64/releases/latest",
+        "jsonpath": "$.assets[?(@.name =~ /rpcs3-v[a-f\\d.-]+_win64_aarch64_clang\\.7z$/)].browser_download_url",
+        "regex": "releases/download/(?<build>build-[a-f\\d]+)/rpcs3-v(?<version>[\\d.-]+)-(?<commit>[a-f\\d]+)_win64_aarch64_clang\\.7z"
     },
     "autoupdate": {
         "architecture": {
